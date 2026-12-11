@@ -4,6 +4,8 @@
 
 I'm a passionate web developer specializing in **full stack development** with the **MERN stack** (MongoDB, Express, React, Node.js). My main programming language is **JavaScript**, and I love building robust, dynamic applications—both for the web and desktop using **Electron**.
 
+🌐 **[View my portfolio](https://jawadawan.com/)**
+
 ---
 
 ## 🛠️ Tech Stack
@@ -41,10 +43,12 @@ A cross-platform desktop app deployed locally at tourist spots, built with **Ele
 
 ---
 
-> *"Code is like humor. When you have to explain it, it’s bad."* – Cory House
+> *"Code is like humor. When you have to explain it, it's bad."* – Cory House
 
 ---
 
 ### 📬 Let's Connect!
 
 Feel free to reach out for collaboration, coding chats, or just to say hi!
+
+🌐 **[Portfolio](https://jawadawan.com/)**
