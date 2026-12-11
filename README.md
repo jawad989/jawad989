@@ -1,54 +1,65 @@
-# Hi, I'm Jawad!
+# Hi, I'm Jawad Awan
 
-### Full Stack Web Developer | MERN & Electron
+**Software Engineer — Systems, Cloud & Reliability**  
+Islamabad, Pakistan
 
-I'm a passionate web developer specializing in **full stack development** with the **MERN stack** (MongoDB, Express, React, Node.js). My main programming language is **JavaScript**, and I love building robust, dynamic applications—both for the web and desktop using **Electron**.
+I'm a software engineer with 2.9 years of experience. Currently at **Stash Technologies**, I own production infrastructure: failure domains, deployment automation, recovery, and observability—not just the application code that runs on top of it.
 
-🌐 **[View my portfolio](https://jawadawan.com/)**
+I've taken live stacks from a single VPS into independent failure domains: stateless applications on the host, MongoDB Atlas for data, and Cloudflare R2 for object storage. I work with least-privilege access, signed media URLs, documented cutovers, rollback plans, and recovery procedures.
 
----
+After a provider ransomware event left three company servers unrecoverable, I rebuilt deployments on bare metal using GitHub Actions, parameterized Ansible playbooks, Dockerized environments, and Ubuntu hardening with UFW and fail2fail. Project redeployments now take approximately five to six minutes.
 
-## 🛠️ Tech Stack
+🌐 **[Portfolio](https://jawadawan.com/)** · **[Email](mailto:jawad.dev1@gmail.com)** · **[GitHub](https://github.com/jawad989)**
 
-- **Languages:** JavaScript (main), TypeScript (learning)
-- **Frameworks:** MERN (MongoDB | Express | React | Node.js), Electron
-- **Libraries:** Framer Motion, Redux, Axios
-- **Tools:** Git & GitHub, VS Code, REST APIs
+## What I Work On
 
----
+- **Cloud & Migration** — Split single-VPS stacks into app, Atlas, and R2 failure domains.
+- **CI/CD & Automation** — GitHub Actions, Ansible, and Docker for repeatable bare-metal deploys.
+- **Observability** — Prometheus, Grafana, and centralized logging on production hosts.
+- **Security & Hardening** — UFW, fail2ban, IP-restricted databases, tunnels, and signed URLs.
+- **Backups & Recovery** — Off-stack dumps, runbooks, and tested redeployment procedures.
 
-### 1. **TDCP – Electronic Ticketing System (Electron App)**
-A cross-platform desktop app deployed locally at tourist spots, built with **Electron**, **Vite + React**, and **Node.js**:
+## Selected Work
 
-- **Backend Services Architecture:**
-  1. **E-Ticketing App Backend:** Built with Node.js + SQLite; manages reservations and ticket assignments.
-  2. **Queue Management System (QMS):** Assigns queue numbers to bookings from the e-ticketing app.
-  3. **Central Cloud Service:** Hosted on cPanel with Node.js + SQL; serves as the source of truth and synchronizes data between local apps.
+### Deck — VPS Control Plane
 
-- **Technical Challenges & Solutions:**
-  - Handled **data syncing issues** between local SQLite databases and the cloud SQL database.
-  - Resolved database errors and foreign key conflicts by dropping FK constraints on the cloud DB and enforcing **business rules at the application/service layer**.
-  - Implemented a **Role-Based Access System** allowing the admin to create, read, update, and delete permissions for different roles, ensuring secure and flexible access management.
-  - Ensured **seamless synchronization** between offline desktop apps and the central cloud.
+A React and FastAPI control plane that runs Ansible entirely in Docker so the host only needs Docker Desktop. Operator workflows include Ubuntu hardening, staged deployments, multi-host backup pulls, smoke preflights, cancellation, local SSH keys, and locally bound UI access.
 
-*Role: Led the development and management of all three services, ensuring smooth operation across local and cloud systems.*
+**Tech:** React · FastAPI · Ansible · Docker · Nginx · TLS
 
----
+### Observability Stack — Metrics & Logs on VPS
 
-## ⚡ About Me
+A Docker Compose observability stack for production hosts. Prometheus scrapes node-exporter every 15 seconds with 15-day retention, Grafana is provisioned with Prometheus and Loki data sources, and node-exporter remains on the internal Docker network. Alloy tails Winston rotated logs and sends them to Loki for centralized logging.
 
-- 🧑‍💻 Always eager to learn new technologies and frameworks
-- 🏗️ Love architecting scalable, maintainable systems
-- 👨‍💼 Focused on delivering impactful solutions for real-world problems
+**Tech:** Prometheus · Grafana · Loki · Alloy · node-exporter
 
----
+### Failure-Domain Migration — Production Cut-over
 
-> *"Code is like humor. When you have to explain it, it's bad."* – Cory House
+Moved a live single-VPS stack into three failure domains: a stateless application, MongoDB Atlas, and Cloudflare R2. Added IP-restricted Atlas access, tunneled administration, short-lived signed media URLs, rclone bulk-then-delta migration, and a read-only old host for rollback.
 
----
+**Tech:** MongoDB Atlas · Cloudflare R2 · rclone · Ansible · Docker
 
-### 📬 Let's Connect!
+## Tools & Technologies
 
-Feel free to reach out for collaboration, coding chats, or just to say hi!
+- **Infrastructure:** Docker, Ubuntu, Linux, Nginx, TLS, PM2
+- **Automation:** Ansible, GitHub Actions
+- **Observability:** Prometheus, Grafana, Loki, Alloy
+- **Cloud:** Cloudflare R2/DNS, MongoDB Atlas
+- **Security:** UFW, fail2ban, IP allowlists, tunnels, least-privilege credentials
+- **Development:** TypeScript, Node.js
 
-🌐 **[Portfolio](https://jawadawan.com/)**
+## My Principles
+
+> “Software fundamentals matter more than ever.” — Matt Pocock
+
+> “AI doesn't fix bad security. It amplifies it.” — Howard Holton
+
+My home turf is making hosts disposable, deploys repeatable, and recovery practiced rather than improvised. I still ship Node.js and TypeScript when the product needs it.
+
+## Get in Touch
+
+- **Email:** [jawad.dev1@gmail.com](mailto:jawad.dev1@gmail.com)
+- **Portfolio:** [jawadawan.com](https://jawadawan.com/)
+- **GitHub:** [github.com/jawad989](https://github.com/jawad989)
+
+**Location:** Islamabad, Pakistan
