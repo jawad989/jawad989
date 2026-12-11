@@ -7,7 +7,7 @@ I'm a software engineer with 2.9 years of experience. Currently at **Stash Techn
 
 I've taken live stacks from a single VPS into independent failure domains: stateless applications on the host, MongoDB Atlas for data, and Cloudflare R2 for object storage. I work with least-privilege access, signed media URLs, documented cutovers, rollback plans, and recovery procedures.
 
-After a provider ransomware event left three company servers unrecoverable, I rebuilt deployments on bare metal using GitHub Actions, parameterized Ansible playbooks, Dockerized environments, and Ubuntu hardening with UFW and fail2fail. Project redeployments now take approximately five to six minutes.
+After a provider ransomware event left three company servers unrecoverable, I rebuilt deployments on bare metal using GitHub Actions, parameterized Ansible playbooks, Dockerized environments, and Ubuntu hardening with UFW and fail2ban. Project redeployments now take approximately five to six minutes.
 
 🌐 **[Portfolio](https://jawadawan.com/)** · **[Email](mailto:jawad.dev1@gmail.com)** · **[GitHub](https://github.com/jawad989)**
 
