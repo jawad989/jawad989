@@ -9,7 +9,7 @@ I've taken live stacks from a single VPS into independent failure domains: state
 
 After a provider ransomware event left three company servers unrecoverable, I rebuilt deployments on bare metal using GitHub Actions, parameterized Ansible playbooks, Dockerized environments, and Ubuntu hardening with UFW and fail2ban. Project redeployments now take approximately five to six minutes.
 
-🌐 **[Portfolio](https://jawadawan.com/)** · **[Email](mailto:jawad.dev1@gmail.com)** · **[GitHub](https://github.com/jawad989)**
+🌐 **[Portfolio](https://jawadawan.com/)** · **[Email](mailto:jawad.dev1@gmail.com)** · **[GitHub](https://github.com/jawad989)** · **[LinkedIn](https://www.linkedin.com/in/jawadawan077/)**
 
 ## What I Work On
 
@@ -61,5 +61,6 @@ My home turf is making hosts disposable, deploys repeatable, and recovery practi
 - **Email:** [jawad.dev1@gmail.com](mailto:jawad.dev1@gmail.com)
 - **Portfolio:** [jawadawan.com](https://jawadawan.com/)
 - **GitHub:** [github.com/jawad989](https://github.com/jawad989)
+- **LinkedIn:** [linkedin.com/in/jawadawan077](https://www.linkedin.com/in/jawadawan077/)
 
 **Location:** Islamabad, Pakistan
